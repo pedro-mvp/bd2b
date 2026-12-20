@@ -1,12 +1,41 @@
 {
   "version": 1,
   "channels": [
-    { "username": "dragonballseriecris" },
-    { "username": "ggvfvf" },
-    { "username": "Dandadan_Latino" },
-    { "username": "ZOIDSZERO" },
-    { "username": "JJKSub_Esp" },
-    { "username": "snk_total" },
-    { "username": "SonoBisqueDollEps" }
+    {
+      "username": "dragonballseriecris"
+    },
+    {
+      "username": "ggvfvf"
+    },
+    {
+      "username": "Dandadan_Latino"
+    },
+    {
+      "username": "ZOIDSZERO"
+    },
+    {
+      "username": "JJKSub_Esp"
+    },
+    {
+      "username": "snk_total"
+    },
+    {
+      "username": "SonoBisqueDollEps"
+    },
+    {
+      "username": "sakamoto_dayyss"
+    },
+    {
+      "username": "AnimeNieRAutomata666"
+    },
+    {
+      "username": "felizvm"
+    },
+    {
+      "username": "snk3latino"
+    },
+    {
+      "username": "A74QU34L057174N35"
+    }
   ]
 }
