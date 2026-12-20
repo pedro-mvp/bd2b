@@ -1,11 +1,4 @@
 {
   "version": 1,
-  "notifications": [
-    {
-      "id": "01b8539e-db0d-48ab-b5bb-9e601894719b",
-      "type": "notice",
-      "title": "Test",
-      "message": "esto es una prueba"
-    }
-  ]
+  "notifications": []
 }
