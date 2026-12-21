@@ -5,7 +5,11 @@
       "id": "2ccb5ef0-8271-4f40-b743-74fa163a1173",
       "type": "notice",
       "title": "Actualización",
-      "message": "descarga la última versión de la app:\nhttps:\/\/drive.google.com\/file\/d\/1-dlH3qan2NPjXwNfr60K0yfldmhE7L_C\/view?usp=sharing"
+      "message": "descarga la última versión de la app:\nhttps:\/\/drive.google.com\/file\/d\/1-dlH3qan2NPjXwNfr60K0yfldmhE7L_C\/view?usp=sharing",
+      "target": {
+        "audience": "atMost",
+        "version": "0.10.60"
+      }
     }
   ]
 }
