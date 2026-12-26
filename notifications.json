@@ -2,6 +2,12 @@
   "version": 1,
   "notifications": [
     {
+      "id": "a60232b2-b65d-4c9a-84b7-8401625e3841",
+      "type": "notice",
+      "title": "Prueba",
+      "message": "notificación de prueba"
+    },
+    {
       "id": "2ccb5ef0-8271-4f40-b743-74fa163a1173",
       "type": "notice",
       "title": "Actualización",
