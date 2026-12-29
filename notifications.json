@@ -5,11 +5,11 @@
       "id": "2ccb5ef0-8271-4f40-b743-74fa163a1173",
       "type": "update",
       "title": "Actualización",
-      "message": "Descargar la última versión de la app para mejorar la experiencia de la app:",
+      "message": "Descargar la última versión de la app para mejorar la experiencia y corregir errores de la app:",
       "url": "https:\/\/drive.google.com\/file\/d\/1-dlH3qan2NPjXwNfr60K0yfldmhE7L_C\/view?usp=sharing",
       "target": {
         "audience": "atMost",
-        "version": "0.12.1"
+        "version": "0.12.24"
       }
     }
   ]
