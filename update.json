@@ -1,8 +1,8 @@
 {
-  "latestVersion": "0.12.30",
+  "latestVersion": "0.12.41",
   "minimumAllowedVersion": "0.11.0",
-  "updateRequired": false,
+  "updateRequired": true,
   "apkUrl": "https:\/\/drive.google.com\/file\/d\/1-dlH3qan2NPjXwNfr60K0yfldmhE7L_C\/view?usp=sharing",
-  "sha256": "6180f0de7ee2105da3256b2ace752680fd019afb0d3dc250cf9994a7f5504842",
+  "sha256": "a1ebd8e39fd0ef5b0de278c5682292e5c2d6c36490d6b8dc2e990d15067c9f0f",
   "updateMessage": "Te presentamos la nueva versión. Actualiza para continuar."
 }
